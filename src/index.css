@@ -29,11 +29,11 @@
   /* ── Primitives — raw palette values ──
    * These define the raw colour palette. They generate classes (e.g. bg-cream-50)
    * but you should avoid using them directly — use semantic tokens instead. */
-  --color-gray-900: #111;
-  --color-gray-700: #333;
+  --color-gray-900: #7B559C;
+  --color-gray-700: #8A64AB;
   --color-gray-500: #666;
-  --color-cream-50:  #f7f7f4;
-  --color-cream-100: #f2f1ed;
+  --color-cream-50:  #F4EEF9;
+  --color-cream-100: #E2D9EA;
   --color-cream-200: #e6e5e0;
   --color-cream-300: #D8D6CE;
   --color-ink:       #26251e;
